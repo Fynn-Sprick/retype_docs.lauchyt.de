@@ -1,0 +1,12 @@
+input: .
+output: .retype
+url: https://docs.lauchyt.de
+branding:
+  title: LauchYT
+  label: Docs
+  logo: images/logo.png
+links:
+#- text: Getting Started
+  #link: https://retype.com/guides/getting-started/
+footer:
+  copyright: "&copy; Copyright {{ year }}. All rights reserved."
